@@ -1,0 +1,9 @@
+/* Shepherd of the Walking Mountains: full-window canvas shell */
+* { box-sizing: border-box; }
+html, body { margin: 0; height: 100%; overflow: hidden; background: #1d2a24; }
+body { font-family: Georgia, "Times New Roman", serif; }
+#stage { position: fixed; inset: 0; display: grid; place-items: center; background: radial-gradient(circle at 50% 38%, #33503f 0%, #16241d 72%); }
+#world { width: min(100vw, calc(100vh * 16 / 9)); height: min(100vh, calc(100vw * 9 / 16)); display: block; background: #87a96b; box-shadow: 0 24px 80px rgba(0,0,0,.55); cursor: crosshair; }
+#world:focus-visible { outline: 3px solid #ffd97a; outline-offset: 3px; }
+#fallback { display: none; color: #f4e8c8; padding: 24px; text-align: center; }
+@media (max-aspect-ratio: 1/1) { #world { width: 100vw; height: auto; } }
